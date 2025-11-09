@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tourist Explorer Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+  <div id="map"></div>
+  
+  <div id="sidebar">
+    <div class="sidebar-header">
+      <div class="header-top">
+        <div class="logo">Explorer</div>
+        <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+      </div>
+      
+      <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search places..." id="searchInput">
+        <span class="search-icon">🔍</span>
+      </div>
+      
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="museum">🏛️ Museums</button>
+        <button class="filter-btn" data-filter="church">⛪ Churches</button>
+        <button class="filter-btn" data-filter="monument">🗿 Monuments</button>
+        <button class="filter-btn" data-filter="castle">🏰 Castles</button>
+      </div>
+    </div>
+    
+    <div id="card-list"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html
